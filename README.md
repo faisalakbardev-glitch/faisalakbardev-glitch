@@ -2,11 +2,10 @@
 
 # Hi there, I'm Faisal Akbar! 👋
 
-**Fullstack Web Developer** from Karawang, Indonesia 🇮🇩  
+**Junior Web Developer** from Karawang, Indonesia 🇮🇩  
 Passionate about creating clean, responsive, and functional websites. Also into networking & IoT!
 
 ---
-
 ### 💻 Tech Stack
 **Frontend Development**  
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
