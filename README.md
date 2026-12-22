@@ -3,17 +3,22 @@
 ![Banner](/image/github-header-banner.png)
 
 # Hi there, I'm Faisal Akbar! 👋
+</div>
 
 **Junior Web Developer** from Karawang, Indonesia 🇮🇩  
 Passionate about creating clean, responsive, and functional websites. Also into networking & IoT!
+
+<div align=center>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://isaldev.my.id/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faisal-akbar-462138277)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faisalakbar.dev@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/isalaja.w?igsh=ZDZvODY1MXVxOW0=)
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/share/1GBdWTMGaJ/)
+
 
 </div>
+
+
 
 ---
 
