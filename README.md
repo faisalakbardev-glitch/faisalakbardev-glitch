@@ -1,9 +1,6 @@
-<div align="center">
-
 ![Banner](/image/github-header-banner.png)
 
 # Hi there, I'm Faisal Akbar! 👋
-</div>
 
 **Junior Web Developer** from Karawang, Indonesia 🇮🇩  
 Passionate about creating clean, responsive, and functional websites. Also into networking & IoT!
