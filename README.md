@@ -18,16 +18,6 @@ Passionate about creating clean, responsive, and functional websites. Also into 
 
 </div>
 
-
-
----
-
-### 👨‍💻 About Me
-- 🔭 Currently learning and growing in **Front-end & Back-end Development**.
-- 🌱 Exploring modern web technologies, automation, and **Networking / IoT**.
-- 🌐 Check out my works at **[isaldev.my.id](https://isaldev.my.id/)**
-- 📫 Feel free to reach out for collaborations or just a friendly chat!
-
 ---
 
 ### 💻 Tech Stack
